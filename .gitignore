@@ -2,3 +2,4 @@
 synthetic_data/
 .ipynb_checkpoints/
 .DS_Store
+!example_data/*.csv
