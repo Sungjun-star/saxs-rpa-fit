@@ -1,0 +1,4 @@
+*.csv
+synthetic_data/
+.ipynb_checkpoints/
+.DS_Store
